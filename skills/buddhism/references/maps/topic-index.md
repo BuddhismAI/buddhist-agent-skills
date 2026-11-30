@@ -19,7 +19,6 @@ These have aggregated content from related collections but no dedicated source c
 | Topic | Scope | Index Doc | Source Collections (cross-ref) |
 |-------|-------|-----------|--------------------------------|
 | pramana (量理/因明) | Valid cognition, Dharmakirti, Dignaga, Nyingma 量之四分 | `../topics/pramana/index.md` | 解义慧剑, 定解宝灯论, 中观庄严论, 入行论 |
-| tantra (密法/金刚乘) | Vajrayana, generation/completion, dzogchen, 显密融通 | `../topics/tantra/index.md` | 定解宝灯论, 大圆满前行, 宝性论 |
 | vinaya (戒律) | Ethics, precepts, three vows (别解脱/菩萨/密乘), 戒体 doctrine | `../topics/vinaya/index.md` | 俱舍论, 入行论, 大圆满前行 |
 
 ## Planned Topics

@@ -41,13 +41,14 @@ Match the question's vocabulary to a topic below, then use that topic's `index.m
 | **prajnaparamita** 般若 | Active | 维摩诘经: 不二法门, 心净国土净, 烦恼即菩提, 尽无尽解脱 (to expand to 金刚经/心经) |
 | **pure-land** 净土 | Active | 极乐愿文大疏: 往生四因, 七支供, 明观福田, 疑障, 临终接引, 颇瓦法; Nyingma Pure Land vs East Asian distinctions |
 | **pramana** 量理/因明 | Seed | 四理, 现量/比量, 量之四分, 八辩才; aggregated from 解义慧剑, 定解宝灯论, 中观庄严论, 入行论; no dedicated 释量论 yet |
-| **tantra** 密法 | Seed | 大圆满直断/顿超, 续部分类, 等净无二, 显密融通, 加行实修; aggregated from 定解宝灯论, 大圆满前行, 宝性论; no tantra root text yet |
+| **tantra** 密法 | Hidden | 大圆满直断/顿超, 续部分类, 等净无二, 显密融通, 加行实修; no wiki is published (`references/topics/tantra/` does not exist: do not read it); search the corpus instead |
 | **vinaya** 戒律 | Seed | 三戒, 戒体, 三聚净戒, 四对治力, 性罪/遮罪, 业道; aggregated from 俱舍论, 入行论, 大圆满前行; no 律藏 root text yet |
 
 **Retrieval tiers.** Tier 1 `references/topics/<topic>/` (index for routing, synthesis docs for cross-collection framework) -> Tier 2 `references/collections/*/` (depth: arguments, verses, stories) -> Tier 3 source corpus (grounding, exact citations). Simple questions may need only Tier 1; complex ones use all three.
 
 - **Active**: route, read the topic index and relevant synthesis docs, drill into collection docs, then search the corpus for citations before final cards.
 - **Seed**: read the seed index (partial coverage), supplement with training knowledge, and say the topic has partial coverage.
+- **Hidden**: no topic index is published, so do not try to read one. Search the corpus for what the sources say, explain rather than instruct, and leave restricted practice to a qualified teacher.
 - **Not listed**: answer from training knowledge and say curated source material doesn't exist yet.
 
 **Multi-topic questions** (e.g. 解义慧剑 spans madhyamaka and pramana): read each topic's index, synthesize, note where topics agree, diverge or complement, and be open about which have wiki coverage.
